@@ -48,7 +48,7 @@ FBX のモーションは、**Rig > Animation Type** を **Humanoid** にして�
 
 どちらも個人が作った非公式のツールです。
 
-VRChat は VRChat Inc. の、Claude は Anthropic の商標です。
+VRChatは、VRChat Inc.の商標です。Claudeは、Anthropicの商標です。
 
 ## 仕組み
 
