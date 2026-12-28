@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0
+
+- 1.0.0 として公開した。撮影の動きは 0.0.1 と同じ。
+- README に、撮った動画を Claude Duet に重ねる手順を足した。
+
 ## 0.0.1
 
 - 名前を「Avatar Loop Recorder」から「Duet Avatar Recorder」に変えた。パッケージの ID は `com.s0iru.duet-avatar-recorder`、メニューは **Tools > S0iRu > Duet Avatar Recorder**。

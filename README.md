@@ -4,7 +4,7 @@
 Claude Duet に重ねるアバター動画を撮るために、個人が作った非公式のツールです。
 待機・考え中・返事中・聞いている・作業中・確認待ち・手を振る・喜ぶ・しょんぼり・うとうとの動きが入っているので、モーションを用意しなくても撮れます。
 
-> まだ開発中です。先にプロジェクトのバックアップを取ってから使ってください。
+> 先にプロジェクトのバックアップを取ってから使ってください。
 
 ## 導入
 
@@ -15,8 +15,6 @@ https://s0iru.github.io/vpm-repos/index.json
 ```
 
 追加ページ: https://s0iru.github.io/vpm-repos/
-
-以前の名前「Avatar Loop Recorder」（`com.s0iru.avatar-loop-recorder`）を入れているプロジェクトでは、このパッケージを入れると古いほうが外れます。撮った動画と、選んだ保存先はそのまま残ります。
 
 対象は Unity 2022.3（Built-in）の VRChat アバタープロジェクトです。
 
@@ -41,6 +39,14 @@ https://s0iru.github.io/vpm-repos/index.json
 モーションの欄は、空のままならデフォルトのモーションで撮ります。自分のモーションで撮りたいときだけ、Humanoid の AnimationClip を入れます。
 最初と最後の姿勢が合わないモーションは、終わりを始まりに重ねて自動でつなぎます。
 FBX のモーションは、**Rig > Animation Type** を **Humanoid** にしてください。
+
+## 撮った動画を Claude Duet に重ねる
+
+1. Chrome 拡張「Chat Avatar Overlay for Claude Duet」を入れる。
+   https://chromewebstore.google.com/detail/hahldffmlajlbphbeofeoehpjeddcbaa
+2. 拡張のアイコンの「動画と保存」から「動画を登録・入れ替える」を開き、撮った動画（`idle.webm` など）をまとめてドロップする。ファイル名は変えないでください。
+
+どちらも個人が作った非公式のツールです。
 
 ## 仕組み
 
